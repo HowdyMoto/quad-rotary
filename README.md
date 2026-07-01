@@ -74,3 +74,7 @@ Constants near the top of [`src/main.cpp`](src/main.cpp):
 - `PULSE_MS` / `GAP_MS` — turn-click timing
 - `BASE_COLOR[]`, `PRESS_COLOR`, `REST_LEVEL`, `FLASH_DECAY`, `BOOT_LEVEL` — LEDs
 - `HOTPLUG_MS` — how often the bus is scanned for added/removed encoders
+
+## License
+
+[MIT](LICENSE) © 2026 Wright Bagwell
